@@ -1,6 +1,9 @@
 To use the 32bit addressing mode, you have to use the Z register.
 
-The example below, will store the colour 'White' in colour memory.
+The example below, will store the colour 'White' into colour memory.
+
+As the start of colour memory is in the top right corner, you should see
+the first character turn to white.
 
     ; colour memory address = $0ff80000
 
