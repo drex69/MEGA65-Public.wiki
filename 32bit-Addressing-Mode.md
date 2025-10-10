@@ -2,9 +2,6 @@ To use the 32bit addressing mode, you have to use the Z register.
 
 The example below, will store the colour 'White' into colour memory.
 
-As the start of colour memory is in the top left corner, you should see
-the first character turn to white.
-
     ; colour memory address = $0ff80000
 
     lda #$00          ; setup, the 32bit address
@@ -22,3 +19,6 @@ the first character turn to white.
                       ; other assemblers may differ.
 
     rts
+
+As the start of colour memory is in the top left corner, you should see
+the first character turn to white.
